@@ -1,0 +1,59 @@
+*{
+    margin:0px;
+    padding:0px;
+    box-sizing: border-box;
+}
+body{
+    background: -webkit-linear-gradient(top , #000E24 ,#E5F0FF);
+    background-repeat: no-repeat;
+}
+.parent{
+    width: 100%;
+    height:100vh;
+    display: flex;
+    flex-flow: row wrap;
+    justify-content: space-around;
+    align-items: center;
+}
+.div1,.div2,.div3{
+    width:40%;
+    height:40%;
+    background-color: #99C2FF;
+    transition: 1s;
+    display: flex;
+    flex-flow: row wrap;
+    justify-content: flex-end;
+    align-items: flex-end;
+    border-radius:25px
+}
+.div1:hover,.div2:hover,.div3:hover{
+    box-shadow: 1px 1px 15px 15px #003D99;
+    
+}
+.div2{
+    flex-flow: column wrap;
+}
+.div3{
+    justify-content: center;
+    align-items: center;
+}
+.nested1,.nested2,.nested3,.nested4,.nested5,.nested6,.nested7,.nested8,.nested9{
+    width: 100px;
+    height: 50px;
+    border: 5px solid black;
+    align-content: center;
+    text-align: center;
+    font-size: 25px;
+    font-weight: bold;
+    transition: 1s;
+    border-radius: 25px;
+}
+.nested1:hover,.nested2:hover,.nested3:hover,.nested4:hover,.nested5:hover,.nested6:hover,.nested7:hover,.nested8:hover,.nested9:hover{
+    transform:scale(1.1,1.1)
+}
+.nested5{
+    margin: 10px 0;
+}
+.nested2,.nested8{
+    margin: 0 10px;
+}
